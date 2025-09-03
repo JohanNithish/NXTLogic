@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="112" height="112" viewBox="0 0 112 112">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#c6cd10"/>
+      <stop offset="1" stop-color="#5f9c39"/>
+    </linearGradient>
+    <filter id="Ellipse_31">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161" result="color"/>
+      <feComposite operator="out" in="SourceGraphic" in2="blur"/>
+      <feComposite operator="in" in="color"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_103" data-name="Group 103" transform="translate(-319 -5703)">
+    <g data-type="innerShadowGroup">
+      <circle id="Ellipse_31-2" data-name="Ellipse 31" cx="56" cy="56" r="56" transform="translate(319 5703)" fill="url(#linear-gradient)"/>
+      <g transform="matrix(1, 0, 0, 1, 319, 5703)" filter="url(#Ellipse_31)">
+        <circle id="Ellipse_31-3" data-name="Ellipse 31" cx="56" cy="56" r="56" fill="#fff"/>
+      </g>
+    </g>
+    <g id="Icon_feather-settings" data-name="Icon feather-settings" transform="translate(350.027 5734.027)">
+      <path id="Path_15" data-name="Path 15" d="M26.3,19.9a6.4,6.4,0,1,1-6.4-6.4A6.4,6.4,0,0,1,26.3,19.9Z" transform="translate(5.071 5.071)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+      <path id="Path_16" data-name="Path 16" d="M40.764,31.375a3.521,3.521,0,0,0,.7,3.884l.128.128a4.27,4.27,0,1,1-6.039,6.039l-.128-.128a3.55,3.55,0,0,0-6.018,2.518v.363a4.268,4.268,0,0,1-8.536,0v-.192a3.521,3.521,0,0,0-2.3-3.222,3.521,3.521,0,0,0-3.884.7l-.128.128a4.27,4.27,0,1,1-6.039-6.039l.128-.128a3.55,3.55,0,0,0-2.518-6.018H5.768a4.268,4.268,0,1,1,0-8.536H5.96a3.521,3.521,0,0,0,3.222-2.3,3.521,3.521,0,0,0-.7-3.884L8.35,14.56a4.27,4.27,0,1,1,6.039-6.039l.128.128a3.521,3.521,0,0,0,3.884.7h.171a3.521,3.521,0,0,0,2.134-3.222V5.768a4.268,4.268,0,1,1,8.536,0V5.96a3.55,3.55,0,0,0,6.018,2.518l.128-.128a4.27,4.27,0,1,1,6.039,6.039l-.128.128a3.521,3.521,0,0,0-.7,3.884v.171a3.521,3.521,0,0,0,3.222,2.134h.363a4.268,4.268,0,0,1,0,8.536h-.192a3.521,3.521,0,0,0-3.222,2.134Z" transform="translate(0 0)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

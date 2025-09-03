@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="67" height="67" viewBox="0 0 67 67">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#c6cd10"/>
+      <stop offset="1" stop-color="#5f9c39"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_100" data-name="Group 100" transform="translate(0.201 -0.135)">
+    <rect id="Rectangle_80" data-name="Rectangle 80" width="67" height="67" rx="12" transform="translate(-0.201 0.135)" fill="url(#linear-gradient)"/>
+    <path id="Icon_ionic-ios-arrow-round-forward" data-name="Icon ionic-ios-arrow-round-forward" d="M29.146,11.678a1.514,1.514,0,0,0-.012,2.132l7.044,7.056H9.37a1.506,1.506,0,0,0,0,3.012h26.8l-7.044,7.056a1.525,1.525,0,0,0,.012,2.132,1.5,1.5,0,0,0,2.12-.012L40.8,23.437h0a1.691,1.691,0,0,0,.313-.475,1.437,1.437,0,0,0,.116-.579,1.51,1.51,0,0,0-.429-1.054l-9.546-9.616A1.476,1.476,0,0,0,29.146,11.678Z" transform="translate(9.013 11.191)" fill="#fff"/>
+  </g>
+</svg>
